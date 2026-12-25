@@ -1,0 +1,26 @@
+{
+  "module_title": "Drone Technology & Sovereignty of Pakistan",
+  "source_document": "pakistan_drone_warfare_consolidated_brief.pdf",
+  "source_description": "User-provided four-page consolidated intelligence and policy brief labelled data through late 2026.",
+  "source_status": "Unverified secondary source; claims require corroboration.",
+  "reviewed_sections": {
+    "page_1": "Broad regional and policy overview",
+    "page_2": "Counter-drone policy discussion; detailed system performance is not republished",
+    "page_3": "Regional dynamics and regulatory themes; legal claims require official verification",
+    "page_4": "Representative militant-activity locations; operational coordinates are intentionally excluded"
+  },
+  "verification_sources_recommended": [
+    "Pakistan Civil Aviation Authority publications and notices",
+    "Official federal and provincial government notifications",
+    "Parliamentary, regulatory and court documents",
+    "Recognised aviation standards bodies",
+    "Peer-reviewed research and reputable independent reporting"
+  ],
+  "excluded_content": [
+    "Weaponisation instructions",
+    "Tactical attack methods and sequencing",
+    "Sensitive operational coordinates",
+    "Detailed electronic-warfare performance specifications",
+    "Counter-system defeat guidance"
+  ]
+}
